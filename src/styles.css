@@ -69,10 +69,37 @@ body {
 .logo {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  font-size: 1.1rem;
+  height: 72px; /* o 72px si quieres más presencia */
+}
+
+.section-momo {
+  margin-top: 4rem;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+}
+
+
+.logo-image {
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+  filter: var(--logo-filter);
+  transition: filter 0.3s ease;
+}
+
+/* Modo claro */
+:root {
+  --logo-filter: none;
+}
+
+/* Modo oscuro */
+[data-theme="dark"] {
+  --logo-filter: invert(1) brightness(1.2);
 }
 
 .logo-mark {

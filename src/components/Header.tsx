@@ -35,10 +35,13 @@ export const Header = ({ locale, theme, onToggleTheme, onToggleLocale }: HeaderP
   return (
     <header className="header">
       <div className="header-inner">
-        <div className="logo">
-          <span className="logo-mark">☕</span>
-          <span className="logo-text">Café Momo</span>
-        </div>
+      <div className="logo">
+        <img
+          src="/assets/logo/zuccaro_G.png"
+          alt="Zuccaro Coffee & Bakery"
+          className="logo-image"
+        />
+      </div>
 
         <nav className="nav">
           <button onClick={() => scrollTo('home')} className="nav-link">
